@@ -1,0 +1,33 @@
+[
+  {
+    "id": "p1",
+    "title": "Nimbus Analytics",
+    "description": "Dashboard analitik real-time untuk tim produk, dibangun dengan Next.js, WebSocket, dan visualisasi data interaktif.",
+    "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+    "tags": ["Next.js", "TypeScript", "WebSocket"],
+    "liveUrl": "https://example.com",
+    "repoUrl": "https://github.com/example/nimbus-analytics",
+    "featured": true,
+    "createdAt": "2026-01-10T08:00:00.000Z"
+  },
+  {
+    "id": "p2",
+    "title": "Stratus Commerce",
+    "description": "Platform e-commerce headless dengan checkout cepat, manajemen inventori, dan integrasi pembayaran lokal.",
+    "imageUrl": "https://images.unsplash.com/photo-1557821552-17105176677c?w=800&q=80",
+    "tags": ["React", "Node.js", "PostgreSQL"],
+    "liveUrl": "https://example.com",
+    "repoUrl": "https://github.com/example/stratus-commerce",
+    "featured": true,
+    "createdAt": "2025-11-02T08:00:00.000Z"
+  },
+  {
+    "id": "p3",
+    "title": "Aurora Notes",
+    "description": "Aplikasi catatan kolaboratif dengan sinkronisasi offline-first dan enkripsi end-to-end.",
+    "imageUrl": "https://images.unsplash.com/photo-1517842645767-c639042777db?w=800&q=80",
+    "tags": ["React Native", "SQLite", "E2E Encryption"],
+    "featured": false,
+    "createdAt": "2025-08-20T08:00:00.000Z"
+  }
+]
